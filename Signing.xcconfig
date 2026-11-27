@@ -1,0 +1,4 @@
+// Set these two lines to sign with your own account, then build and run the DuoLab scheme
+// on your iPhone. The team ID is in Xcode > Settings > Accounts, or developer.apple.com > Membership.
+DEVELOPMENT_TEAM =
+BUNDLE_ID_PREFIX = com.example

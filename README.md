@@ -22,4 +22,18 @@ What it checks:
 
 Same scene setup as TeleprompterX: `UIApplicationSupportsMultipleScenes = NO` (DuoLab/Info.plist).
 
-Build: `xcodegen generate`, then archive the DuoLab scheme (bundle ID `io.fadel.DuoLab`, team KUC6B4JW25).
+## Running it (on your own iPhone Duo, signed with your account)
+
+Needs Xcode 27.1 or later (the iOS 27.1 SDK) and an iPhone Duo on iOS 27.1+.
+
+1. Open `Signing.xcconfig` and fill in `DEVELOPMENT_TEAM` (your team ID) and `BUNDLE_ID_PREFIX`
+   (any reverse-DNS prefix you own, e.g. `com.yourname`). A free personal team works.
+2. Open `DuoLab.xcodeproj`, pick your iPhone Duo as the destination, and Run (⌘R).
+3. In the app: run the folded sweep, then the open sweep, then the Outer display screen (answer the
+   questions there), then **Create report** and send the JSON file to support@fadel.io.
+
+The app uses the camera and microphone only for the short test clips. The clips are deleted
+straight after they're read back; the report keeps a small thumbnail of each, plus camera details
+and a log. No contacts, photos or location.
+
+(`project.yml` is the XcodeGen spec the project was generated from; you don't need XcodeGen.)
