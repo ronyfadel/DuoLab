@@ -1,0 +1,344 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		16462CFF048365D264F8083B /* EventLog.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71BA08EA52BE6A1B9E6550E5 /* EventLog.swift */; };
+		27CDC65D9A48F82D285E7F40 /* CaptureLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = B70E6A415989EC5C2D3BD245 /* CaptureLab.swift */; };
+		3286149584064B27133B4F6C /* DeviceState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 90482FDEB0C63ADD7EC65001 /* DeviceState.swift */; };
+		509D2C7935E60547F2B60301 /* OuterDisplayProbe.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0720401143137FCBB9FC2C56 /* OuterDisplayProbe.swift */; };
+		6E517FEE52C002B7FBB5F019 /* CameraInventory.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4EE2A8A00861B42DEC570DC /* CameraInventory.swift */; };
+		76D077B3296CEECDE197021B /* TestRunner.swift in Sources */ = {isa = PBXBuildFile; fileRef = B1C383CC230CC912084C1C71 /* TestRunner.swift */; };
+		7DEB86DCBA0EAD400B3F6404 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C0F4A7C4A50214269D3C9F5 /* ContentView.swift */; };
+		940F18D53EC76599F755BFCF /* DuoLabApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 00AAEC0979EBCC4B6AC567BA /* DuoLabApp.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		00AAEC0979EBCC4B6AC567BA /* DuoLabApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DuoLabApp.swift; sourceTree = "<group>"; };
+		016F30B283A8A6361D97D96B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		0720401143137FCBB9FC2C56 /* OuterDisplayProbe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OuterDisplayProbe.swift; sourceTree = "<group>"; };
+		670037607CB042EF0925B3FA /* DuoLab.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = DuoLab.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		71BA08EA52BE6A1B9E6550E5 /* EventLog.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EventLog.swift; sourceTree = "<group>"; };
+		90482FDEB0C63ADD7EC65001 /* DeviceState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceState.swift; sourceTree = "<group>"; };
+		9C0F4A7C4A50214269D3C9F5 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		A4EE2A8A00861B42DEC570DC /* CameraInventory.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraInventory.swift; sourceTree = "<group>"; };
+		B1C383CC230CC912084C1C71 /* TestRunner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestRunner.swift; sourceTree = "<group>"; };
+		B70E6A415989EC5C2D3BD245 /* CaptureLab.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CaptureLab.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		54E8B929A6B23BAB5ED575E3 = {
+			isa = PBXGroup;
+			children = (
+				E4EC0DEC49B373E268CCC749 /* DuoLab */,
+				DB27C1CABCBF199F7B5CF3D4 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DB27C1CABCBF199F7B5CF3D4 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				670037607CB042EF0925B3FA /* DuoLab.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E4EC0DEC49B373E268CCC749 /* DuoLab */ = {
+			isa = PBXGroup;
+			children = (
+				A4EE2A8A00861B42DEC570DC /* CameraInventory.swift */,
+				B70E6A415989EC5C2D3BD245 /* CaptureLab.swift */,
+				9C0F4A7C4A50214269D3C9F5 /* ContentView.swift */,
+				90482FDEB0C63ADD7EC65001 /* DeviceState.swift */,
+				00AAEC0979EBCC4B6AC567BA /* DuoLabApp.swift */,
+				71BA08EA52BE6A1B9E6550E5 /* EventLog.swift */,
+				016F30B283A8A6361D97D96B /* Info.plist */,
+				0720401143137FCBB9FC2C56 /* OuterDisplayProbe.swift */,
+				B1C383CC230CC912084C1C71 /* TestRunner.swift */,
+			);
+			path = DuoLab;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		FFE275B15FACD1EFFA9CB043 /* DuoLab */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4330E5A4CB1842D9B29B4716 /* Build configuration list for PBXNativeTarget "DuoLab" */;
+			buildPhases = (
+				43F85BBA54F9D5A2B96E015D /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = DuoLab;
+			packageProductDependencies = (
+			);
+			productName = DuoLab;
+			productReference = 670037607CB042EF0925B3FA /* DuoLab.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6FF9661E59F52EEAF5C6B809 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					FFE275B15FACD1EFFA9CB043 = {
+						DevelopmentTeam = KUC6B4JW25;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = C60C16B31B0E744952815327 /* Build configuration list for PBXProject "DuoLab" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 54E8B929A6B23BAB5ED575E3;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = DB27C1CABCBF199F7B5CF3D4 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				FFE275B15FACD1EFFA9CB043 /* DuoLab */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		43F85BBA54F9D5A2B96E015D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				6E517FEE52C002B7FBB5F019 /* CameraInventory.swift in Sources */,
+				27CDC65D9A48F82D285E7F40 /* CaptureLab.swift in Sources */,
+				7DEB86DCBA0EAD400B3F6404 /* ContentView.swift in Sources */,
+				3286149584064B27133B4F6C /* DeviceState.swift in Sources */,
+				940F18D53EC76599F755BFCF /* DuoLabApp.swift in Sources */,
+				16462CFF048365D264F8083B /* EventLog.swift in Sources */,
+				509D2C7935E60547F2B60301 /* OuterDisplayProbe.swift in Sources */,
+				76D077B3296CEECDE197021B /* TestRunner.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		27E2AC582BB060CB400D6194 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = KUC6B4JW25;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		7D55906C693728451E5208DC /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DuoLab/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Duo Lab";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Duo Lab films short test clips with each camera to find out which ones Teleprompter can use.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Duo Lab records sound with its test clips, the way Teleprompter does.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UIFileSharingEnabled = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.fadel.DuoLab;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		8FC3D63DB6EA4FD34E40AC20 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = DuoLab/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Duo Lab";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSSupportsOpeningDocumentsInPlace = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "Duo Lab films short test clips with each camera to find out which ones Teleprompter can use.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "Duo Lab records sound with its test clips, the way Teleprompter does.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UIFileSharingEnabled = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UIUserInterfaceStyle = Dark;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = io.fadel.DuoLab;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		EF73DE66BAC422489218D0CA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 1;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = KUC6B4JW25;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				MARKETING_VERSION = 1.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		4330E5A4CB1842D9B29B4716 /* Build configuration list for PBXNativeTarget "DuoLab" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7D55906C693728451E5208DC /* Debug */,
+				8FC3D63DB6EA4FD34E40AC20 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C60C16B31B0E744952815327 /* Build configuration list for PBXProject "DuoLab" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				27E2AC582BB060CB400D6194 /* Debug */,
+				EF73DE66BAC422489218D0CA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6FF9661E59F52EEAF5C6B809 /* Project object */;
+}
